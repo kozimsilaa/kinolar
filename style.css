@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #b9b9ff;
+    color: white;
+    padding: 40px;
+}
+
+select,
+input {
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #1c1c2e;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    min-width: 180px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+select:hover {
+    background: #292947;
+}
+
+.ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.movie-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.container__card {
+    position: relative;
+}
+
+.container__card img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.shadow {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(7, 5, 5, 0.9), rgba(255, 0, 0, 0.2));
+    border-radius: 20px;
+}
+
+.content {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+}
+
+.content h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.date {
+    font-size: 14px;
+    color: rgb(159, 159, 159);
+    margin-bottom: 5px;
+}
+
+.content b {
+    font-size: 14px;
+    color: #ffcc00;
+}
+
+.stars {
+    margin: 8px 0;
+}
+
+.checked {
+    color: gold;
+}
+
+.hex-tag {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 5px;
+}
+
+.tog {
+    background: #ff0055;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+.watch-card {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.watch-card button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff0055, #ff6600);
+    color: white;
+    transition: 0.4s;
+}
+
+.watch-card button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff005599;
+}
+
+.movie-card:hover img {
+    transform: scale(1.05);
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+}
